@@ -23,6 +23,18 @@ st.markdown("""
     background: linear-gradient(135deg, #101010 0%, #181818 55%, #202020 100%);
     color: #FFFFFF;
 }
+/* Mensajes de resultados y alertas */
+[data-testid="stAlert"] {
+    background-color: #D1FAE5 !important;
+    border: 1px solid #1DB954 !important;
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #14532D !important;
+}
 
 [data-testid="stHeader"] {
     background: rgba(0,0,0,0);
